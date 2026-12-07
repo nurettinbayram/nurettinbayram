@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Nurettin Bayram 👋</h1>
 
 <h3 align="center">
-QA Automation Engineer | Selenium | Java | API Testing
+QA Automation Engineer | Selenium | Java | Python | JavaScript | API Testing
 </h3>
 
 <p align="center">
@@ -24,13 +24,7 @@ Building Reliable Software Through Automation
 
 ---
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nurettinbayram&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ## 🧪 QA Automation Toolkit
 
@@ -41,6 +35,13 @@ Building Reliable Software Through Automation
   <img src="https://img.shields.io/badge/REST_Assured-2E8B57?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+</p>
+
+---
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nurettinbayram&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
