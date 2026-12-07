@@ -27,13 +27,6 @@ Building Reliable Software Through Automation
 ## 📊 GitHub Statistics
 
 <p align="center">
-  
-  <img height="170"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=nurettinbayram&layout=compact&theme=github_dark" />
-
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nurettinbayram&theme=tokyonight&hide_border=true" />
 </p>
 
