@@ -19,7 +19,7 @@ Building Reliable Software Through Automation
 ## 🚀 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,javascript,html,postman,github,jenkins,mysql,maven,react,expo" />
+  <img src="https://skillicons.dev/icons?i=java,python,javascript,html,postman,github,jenkins,mysql,maven,react" />
 </p>
 
 ---
