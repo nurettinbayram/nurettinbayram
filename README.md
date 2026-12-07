@@ -29,7 +29,8 @@ Building Reliable Software Through Automation
 <p align="center">
   
   <img height="170"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=nurettinbayram&layout=compact&theme=tokyonight&hide_border=true" />
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=nurettinbayram&layout=compact&theme=github_dark" />
+
 </p>
 
 <p align="center">
