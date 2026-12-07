@@ -116,7 +116,8 @@ I'm a QA Automation Engineer with 6+ years of experience in manual and automated
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nurettinbayram&theme=tokyonight&margin-w=15&margin-h=15" />
+  <img src="https://github-profile-trophy.vercel.app/?username=nurettinbayram&theme=tokyonight&row=1&column=7" />
+
 </p>
 
 ---
