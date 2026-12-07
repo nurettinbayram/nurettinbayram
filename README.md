@@ -105,16 +105,7 @@ I'm a QA Automation Engineer with 6+ years of experience in manual and automated
 - Tested order tracking and issue resolution functionality
 - Worked closely with developers, business analysts, and stakeholders
 
----
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nurettinbayram&theme=tokyonight&row=1&column=7" />
-
-</p>
-
----
 
 ## 📫 Connect With Me
 
@@ -123,7 +114,7 @@ I'm a QA Automation Engineer with 6+ years of experience in manual and automated
     LinkedIn
   </a>
   •
-  <a href="mailto:nb.nurettinbayram@gmail.com">
+  <a href="mailto:nurettinbayram.qa@gmail.com">
     Email
   </a>
   •
